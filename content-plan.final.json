@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "title": "Контент-план · місяць 1",
+  "startDate": "2026-12-14",
+  "startDateNote": "YYYY-MM-DD; дата слота = startDate + (slot-1) днів. Дати у слотах не хранятся.",
+  "statuses": [
+    "planned",
+    "in_progress",
+    "ready",
+    "published"
+  ],
+  "showOnSiteWhen": [
+    "ready",
+    "published"
+  ],
+  "styles": {
+    "V": "Вопрос",
+    "E": "Эпизод"
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "status": "planned",
+      "person": {
+        "id": "yaroslav-mudryi",
+        "nameUk": "Ярослав Мудрий",
+        "sphere": "власть",
+        "era": "Средневековье",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Ярослав Мудрий",
+        "portrait": "./portraits/yaroslav-mudryi.jpg",
+        "portraitCaption": "Історичний портрет Ярослава Мудрого"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 2,
+      "status": "planned",
+      "person": {
+        "id": "hypatia",
+        "nameUk": "Гіпатія Александрійська",
+        "sphere": "наука, мысль",
+        "era": "Античность",
+        "region": "Египет",
+        "ukraine": false,
+        "female": true,
+        "wikiTitle": "Гіпатія",
+        "portrait": "./portraits/hypatia.jpg",
+        "portraitCaption": "Історичний портрет Гіпатії Александрійської"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 3,
+      "status": "planned",
+      "person": {
+        "id": "zankovetska",
+        "nameUk": "Марія Заньковецька",
+        "sphere": "театр",
+        "era": "XIX в.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": true,
+        "wikiTitle": "Заньковецька Марія Костянтинівна",
+        "portrait": "./portraits/zankovetska.jpg",
+        "portraitCaption": "Портрет Марії Заньковецької"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 4,
+      "status": "planned",
+      "person": {
+        "id": "ibn-sina",
+        "nameUk": "Ібн Сіна (Авіценна)",
+        "sphere": "наука",
+        "era": "Средневековье",
+        "region": "Ближний Восток, Центральная Азия",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Авіценна",
+        "portrait": "./portraits/ibn-sina.jpg",
+        "portraitCaption": "Історичний портрет Ібн Сіни (Авіценни)"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 5,
+      "status": "planned",
+      "person": {
+        "id": "socrates",
+        "nameUk": "Сократ",
+        "sphere": "мысль",
+        "era": "Античность",
+        "region": "Европа (Греция)",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Сократ",
+        "portrait": "./portraits/socrates.jpg",
+        "portraitCaption": "Античний бюст Сократа"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 6,
+      "status": "planned",
+      "person": {
+        "id": "semmelweis",
+        "nameUk": "Ігнац Земмельвайс",
+        "sphere": "медицина",
+        "era": "XIX в.",
+        "region": "Европа",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Ігнац Земмельвейс",
+        "portrait": "./portraits/semmelweis.jpg",
+        "portraitCaption": "Портрет Ігнаца Земмельвайса"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 7,
+      "status": "planned",
+      "person": {
+        "id": "confucius",
+        "nameUk": "Конфуцій",
+        "sphere": "мысль",
+        "era": "Античность",
+        "region": "Азия",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Конфуцій",
+        "portrait": "./portraits/confucius.jpg",
+        "portraitCaption": "Історичний портрет Конфуція"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 8,
+      "status": "planned",
+      "person": {
+        "id": "skovoroda",
+        "nameUk": "Григорій Сковорода",
+        "sphere": "мысль",
+        "era": "XVIII в.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Сковорода Григорій Савич"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 9,
+      "status": "planned",
+      "person": {
+        "id": "mansa-musa",
+        "nameUk": "Манса Муса",
+        "sphere": "власть",
+        "era": "Средневековье",
+        "region": "Африка",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Манса Муса"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 10,
+      "status": "planned",
+      "person": {
+        "id": "aristotle",
+        "nameUk": "Арістотель",
+        "sphere": "мысль, наука",
+        "era": "Античность",
+        "region": "Европа (Греция)",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Арістотель"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 11,
+      "status": "planned",
+      "person": {
+        "id": "lovelace",
+        "nameUk": "Ада Лавлейс",
+        "sphere": "наука",
+        "era": "XIX в.",
+        "region": "Европа",
+        "ukraine": false,
+        "female": true,
+        "wikiTitle": "Ада Лавлейс"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 12,
+      "status": "planned",
+      "person": {
+        "id": "lysenko",
+        "nameUk": "Микола Лисенко",
+        "sphere": "музыка",
+        "era": "XIX в.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Лисенко Микола Віталійович"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 13,
+      "status": "planned",
+      "person": {
+        "id": "ashoka",
+        "nameUk": "Ашока",
+        "sphere": "власть",
+        "era": "Античность",
+        "region": "Азия",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Ашока"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 14,
+      "status": "planned",
+      "person": {
+        "id": "franko",
+        "nameUk": "Іван Франко",
+        "sphere": "литература",
+        "era": "XIX–XX вв.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Франко Іван Якович"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 15,
+      "status": "planned",
+      "person": {
+        "id": "danylo-halytskyi",
+        "nameUk": "Данило Галицький",
+        "sphere": "власть, война",
+        "era": "Средневековье",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Данило Галицький"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 16,
+      "status": "planned",
+      "person": {
+        "id": "epictetus",
+        "nameUk": "Епіктет",
+        "sphere": "мысль",
+        "era": "Античность",
+        "region": "Европа (Рим)",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Епіктет"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 17,
+      "status": "planned",
+      "person": {
+        "id": "archipenko",
+        "nameUk": "Олександр Архипенко",
+        "sphere": "скульптура",
+        "era": "XX в.",
+        "region": "Украина, США",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Архипенко Олександр Порфирович"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 18,
+      "status": "planned",
+      "person": {
+        "id": "bolivar",
+        "nameUk": "Сімон Болівар",
+        "sphere": "война, власть",
+        "era": "XIX в.",
+        "region": "Америка",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Сімон Болівар"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 19,
+      "status": "planned",
+      "person": {
+        "id": "gentileschi",
+        "nameUk": "Артемізія Джентілескі",
+        "sphere": "искусство",
+        "era": "XVII в.",
+        "region": "Европа (Италия)",
+        "ukraine": false,
+        "female": true,
+        "wikiTitle": "Артемізія Джентілескі"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 20,
+      "status": "planned",
+      "person": {
+        "id": "jan-hus",
+        "nameUk": "Ян Гус",
+        "sphere": "религия",
+        "era": "XV в.",
+        "region": "Европа",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Ян Гус"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 21,
+      "status": "planned",
+      "person": {
+        "id": "tagore",
+        "nameUk": "Рабіндранат Тагор",
+        "sphere": "литература",
+        "era": "XX в.",
+        "region": "Азия",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Рабіндранат Тагор"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 22,
+      "status": "planned",
+      "person": {
+        "id": "archimedes",
+        "nameUk": "Архімед",
+        "sphere": "наука",
+        "era": "Античность",
+        "region": "Европа (Сицилия)",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Архімед"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 23,
+      "status": "planned",
+      "person": {
+        "id": "shevchenko",
+        "nameUk": "Тарас Шевченко",
+        "sphere": "литература, живопись",
+        "era": "XIX в.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Шевченко Тарас Григорович"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 24,
+      "status": "planned",
+      "person": {
+        "id": "mendel",
+        "nameUk": "Грегор Мендель",
+        "sphere": "наука",
+        "era": "XIX в.",
+        "region": "Европа",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Грегор Мендель"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 25,
+      "status": "planned",
+      "person": {
+        "id": "murasaki",
+        "nameUk": "Мурасакі Сікібу",
+        "sphere": "литература",
+        "era": "Средневековье",
+        "region": "Азия",
+        "ukraine": false,
+        "female": true,
+        "wikiTitle": "Мурасакі Сікібу"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 26,
+      "status": "planned",
+      "person": {
+        "id": "sahaidachnyi",
+        "nameUk": "Петро Конашевич-Сагайдачний",
+        "sphere": "война, власть",
+        "era": "XVII в.",
+        "region": "Украина",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Петро Конашевич-Сагайдачний"
+      },
+      "style": "E",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 27,
+      "status": "planned",
+      "person": {
+        "id": "mandela",
+        "nameUk": "Нельсон Мандела",
+        "sphere": "политика",
+        "era": "XX в.",
+        "region": "Африка",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Нельсон Мандела"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 28,
+      "status": "planned",
+      "person": {
+        "id": "sikorsky",
+        "nameUk": "Ігор Сікорський",
+        "sphere": "изобретательство",
+        "era": "XX в.",
+        "region": "Украина, США",
+        "ukraine": true,
+        "female": false,
+        "wikiTitle": "Сікорський Ігор Іванович"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 29,
+      "status": "planned",
+      "person": {
+        "id": "marcus-aurelius",
+        "nameUk": "Марк Аврелій",
+        "sphere": "власть, мысль",
+        "era": "Античность",
+        "region": "Европа (Рим)",
+        "ukraine": false,
+        "female": false,
+        "wikiTitle": "Марк Аврелій"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    },
+    {
+      "slot": 30,
+      "status": "planned",
+      "person": {
+        "id": "mary-seacole",
+        "nameUk": "Мері Сікол",
+        "sphere": "медицина",
+        "era": "XIX в.",
+        "region": "Ямайка, Британия, Крым",
+        "ukraine": false,
+        "female": true,
+        "wikiTitle": "Мері Сікол"
+      },
+      "style": "V",
+      "article": null,
+      "note": "",
+      "replacedFrom": []
+    }
+  ]
+}
